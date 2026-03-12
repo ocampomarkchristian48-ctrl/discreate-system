@@ -1,56 +1,84 @@
 body{
-font-family:Arial;
-background:#111;
+font-family:Arial, Helvetica, sans-serif;
+background:#0f0f0f;
 color:white;
 text-align:center;
+margin:0;
+height:100vh;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
 }
+
+/* TITLE */
 
 .title{
-font-size:50px;
-margin-top:20px;
+font-size:90px;
+font-weight:bold;
+margin-bottom:30px;
+letter-spacing:3px;
 }
 
+/* SCREEN CONTAINER */
+
 .screen{
-margin-top:40px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:20px;
 }
 
 .hidden{
 display:none;
 }
 
+/* INPUT */
+
 input{
-padding:10px;
-font-size:16px;
+padding:15px;
+font-size:22px;
+width:280px;
+border-radius:8px;
+border:none;
+text-align:center;
 }
 
+/* BUTTON */
+
 button{
-padding:10px 20px;
-margin:10px;
-font-size:16px;
+padding:15px 35px;
+font-size:22px;
 cursor:pointer;
 border:none;
 background:#00c3ff;
 color:white;
-border-radius:5px;
+border-radius:8px;
+transition:0.2s;
 }
 
 button:hover{
 background:#009ed1;
+transform:scale(1.05);
 }
+
+/* BALLS */
 
 .balls{
 display:flex;
 justify-content:center;
 flex-wrap:wrap;
-width:320px;
-margin:auto;
+width:420px;
+margin-top:10px;
 }
 
 .ball{
-width:40px;
-height:40px;
+width:60px;
+height:60px;
 border-radius:50%;
-margin:5px;
+margin:8px;
 }
 
 .red{
@@ -65,29 +93,42 @@ background:blue;
 background:green;
 }
 
+/* QUESTIONS */
+
+p{
+font-size:26px;
+max-width:600px;
+line-height:1.4;
+}
+
+/* DROPDOWN */
+
 .logicBox{
 display:flex;
 flex-direction:column;
-width:200px;
-margin:auto;
+width:260px;
+gap:15px;
 }
 
 select{
-margin:10px;
-padding:5px;
+padding:10px;
+font-size:18px;
+border-radius:6px;
 }
+
+/* CHARACTER */
 
 .character{
 position:fixed;
-bottom:20px;
-right:20px;
-width:200px;
+bottom:25px;
+right:25px;
+width:220px;
 text-align:center;
 }
 
 .avatar{
-width:80px;
-height:80px;
+width:90px;
+height:90px;
 background:#00c3ff;
 border-radius:50%;
 margin:auto;
@@ -95,15 +136,15 @@ animation:float 2s infinite ease-in-out;
 }
 
 #characterText{
-background:#222;
-padding:10px;
+background:#1f1f1f;
+padding:12px;
 border-radius:10px;
-font-size:14px;
+font-size:15px;
 margin-top:8px;
 }
 
 @keyframes float{
 0%{transform:translateY(0)}
-50%{transform:translateY(-10px)}
+50%{transform:translateY(-12px)}
 100%{transform:translateY(0)}
 }
